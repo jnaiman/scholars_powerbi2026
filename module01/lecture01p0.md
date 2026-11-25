@@ -59,7 +59,7 @@ Power query is something we won't be using right away, but we will be using it s
 
 ## How to get setup with Excel
 
-Further instructions on our [third walkthrough](https://docs.google.com/document/d/195XTNmFAxPspCuP_xFSVE3WTAWV1UVPYibp-EQGS-L0/edit?usp=sharing).
+Further instructions on our [third walkthrough](COURSE_WEBPAGE/assets/webpages/walkthrough3/PowerBIWalkthrough3FormattingDataforBetterViz.html).
 
 <img src="images/excel/thirdwalkthroughscholars.png" alt="Highlight of link to the 'Third Walkthrough' of PowerBI on our Syllabus.">
 

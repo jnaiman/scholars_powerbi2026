@@ -15,7 +15,7 @@ Source for the workshop website (Jekyll + GitHub Pages).
 ## Set up course for a new semester
 
 1. Make the new repo (e.g. `scholars_powerbi2027`) and enable GitHub Pages.
-2. In `_config.yml`, update the "CHANGE THESE EVERY SEMESTER" block. The `baseurl` is the only place the repo name is written. The workshop URL, GitHub links and walkthrough PDF links are all built from it.
+2. In `_config.yml`, update the "CHANGE THESE EVERY SEMESTER" block. The `baseurl` is the only place the repo name is written. The workshop URL and GitHub links are all built from it.
 3. In `_data/class.yml`, update the semester, workshop date/time and room, and the `urls` (MediaSpace channel, IS445 link).
 4. In lecture slides, use the ALL-CAPS placeholders (`COURSE_WEBPAGE`, `COURSE_MEDIASPACE`, ...) instead of hardcoded URLs. The full list is in the header of `_data/class.yml`.
 5. Re-run the walkthroughs in the current Power BI / Excel, and work through `update_table.md`.

@@ -4,14 +4,9 @@ icon: undraw_data-reports_uylc.svg
 visible: true
 notitle: true
 examples:
-  - filename: w3pdf
-    type: github
-    title: Walkthrough 3 (PDF version)
-    description: Access the walkthrough 3 as a PDF.
-    link: assets/pdfs/PowerBI%20Walkthrough%20%233%20--%20Formatting%20Data%20for%20Better%20Viz.pdf
   - filename: w3html
     type: webpage
-    title: Walkthrough 3 (HTML version)
+    title: Walkthrough 3
     description: Access the walkthrough 3 as a webpage.
     link: walkthrough3/PowerBIWalkthrough3FormattingDataforBetterViz.html
 data:
@@ -27,6 +22,6 @@ data:
 
 ### Optional Reading and Materials
 
-1. Walkthrough 3 -- <a href="https://docs.google.com/document/d/195XTNmFAxPspCuP_xFSVE3WTAWV1UVPYibp-EQGS-L0/edit?usp=sharing">Google Doc</a> OR <a href="https://github.com/{{site.githuburlbase}}{{site.baseurl}}/blob/{{site.branch}}/assets/pdfs/PowerBI%20Walkthrough%20%233%20--%20Formatting%20Data%20for%20Better%20Viz.pdf">PDF version</a> OR <a href="{{site.baseurl}}/assets/webpages/walkthrough3/PowerBIWalkthrough3FormattingDataforBetterViz.html">HTML webpage version</a> & <a href="https://mediaspace.illinois.edu/media/t/1_6oc0l2px/394597573">MediaSpace Video</a> 
+1. Walkthrough 3 -- <a href="{{site.baseurl}}/assets/webpages/walkthrough3/PowerBIWalkthrough3FormattingDataforBetterViz.html">webpage</a> & <a href="https://mediaspace.illinois.edu/media/t/1_6oc0l2px/394597573">MediaSpace Video</a> 
 2. <a href="https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query">Microsoft's intro to PowerQuery</a>
 

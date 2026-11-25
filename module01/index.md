@@ -14,11 +14,6 @@ examples:
     title: Link to online PowerBI version
     description: Access the online PowerBI version with your Illinois account.
     link: https://app.fabric.microsoft.com/home?experience=power-bi
-  - filename: TurnOnGoogle
-    type: iodide
-    title: Turn on Google Apps (Optional)
-    description: Turn on your google apps with your @illinois email
-    link: https://cloud-dashboard.illinois.edu/cbdash/
 ---
 
 # Introduction to this Workshop

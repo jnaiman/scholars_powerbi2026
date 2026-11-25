@@ -17,7 +17,7 @@
 # CHANGE THESE EVERY SEMESTER (part 1 of 2)
 #
 # This block is the *only* place the semester's repo name lives.  Everything
-# else (course webpage URL, GitHub URL, links to the walkthrough PDFs) is
+# else (course webpage URL, GitHub URL, links to files in the repo) is
 # derived from it:
 #
 #   course webpage : {{ site.url }}{{ site.baseurl }}
@@ -68,6 +68,7 @@ exclude:
   - node_modules
   - vendor
   - update_table.md
+  - assets/pdfs   # old walkthrough PDFs, kept in the repo but not published
 
 defaults:
   -

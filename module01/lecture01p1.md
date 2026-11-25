@@ -67,7 +67,7 @@ notes:
 **highlight:**
 1. lecture slides
 2. resources/data
-3. walkthroughs -- point out PDF versions have slightly nicer formatting, the HTML is translatable
+3. walkthroughs -- point out they are webpages, so they can be translated
 
 **pause for questions**
 
