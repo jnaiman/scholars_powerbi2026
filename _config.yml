@@ -67,7 +67,6 @@ exclude:
   - Gemfile.lock
   - node_modules
   - vendor
-  - update_table.md
   - assets/pdfs   # old walkthrough PDFs, kept in the repo but not published
 
 defaults:

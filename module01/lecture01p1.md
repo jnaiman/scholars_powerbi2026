@@ -42,6 +42,14 @@ So you all might be more adept at doing this than I, but a few pointers just in 
 
 ---
 
+## Course Goals
+
+* Introduction/review of Data Visualization concepts
+* Introduction to PowerBI as a non-programming data visualization tool
+* Where to learn more
+
+---
+
 ## The course webpage
 
 [The syllabus](COURSE_WEBPAGE/syllabus) covers more than we'll probably get to!

@@ -1,3 +1,8 @@
+---
+layout: default
+title: Update checklist
+---
+
 # Fall 2026 update checklist
 
 Items from the semester review that can't be fixed in the site text alone.
@@ -12,69 +17,84 @@ software. Text-only fixes are already made (see "Already done" at the bottom).
 | 2 | `_data/class.yml` → `urls` → `mediaspace` | The MediaSpace channel is still the "...Workshop 2025" channel. It's used in the Module 5 slides (`COURSE_MEDIASPACE`) and is now listed on the syllabus. | Keep it, or make a 2026 channel and paste the new URL here. Nothing else needs to change. | DONE |
 | 3 | `date:` front matter in every `module*/lecture*.md` | Lecture dates are still 2025 (Aug-Oct 2025). They aren't shown anywhere. | Optional: set them to the workshop date, or leave as is. | DONE |
 
-## Walkthroughs: re-run in the current software
+## Walkthroughs
+
+Everything to fix in the three walkthroughs, grouped by walkthrough and listed
+in the order the steps appear. Row numbers are unchanged from earlier versions
+of this file, so cross-references like "see #39" still work.
 
 The walkthroughs exist as the Google Doc (your source; no longer linked from
 the site) and the HTML (`assets/webpages/`), which is the only version the site
-links to. The old PDFs are still in
-`assets/pdfs/` but are no longer linked or published (excluded in `_config.yml`).
-Suggested workflow: edit the Google Doc, then re-export the HTML ("Download → Web
-page") so the two stay in sync. Re-exporting overwrites the HTML-only fixes
-listed in #31, so make those in the Google Doc first. Then check that the MediaSpace videos linked from
-Modules 3 and 4 still match.
+links to. The old PDFs are still in `assets/pdfs/` but are no longer linked or
+published (excluded in `_config.yml`). Suggested workflow: edit the Google Doc,
+then re-export the HTML ("Download → Web page") so the two stay in sync.
+Re-exporting overwrites the HTML-only fixes listed in #31, so make those in the
+Google Doc first.
 
-| # | Walkthrough | Description | Suggested fix | Status |
-|---|---|---|---|---|
-| 4 | WT2 & WT3 (Filled map sections) — **see #41 for what the docs say** | **Microsoft is retiring the Bing-based Map / Filled map visuals in favor of the Azure Maps visual.** No firm removal date has been published, but third-party reports say it was deprecated around mid/late 2025. WT2's "Attempt #2: Adding in a Map Visualization" and all of WT3's "PowerBI Plot #2: Filled World Map" (Location field, tooltips, `fx` gradient conditional formatting, "Dark"/"Aerial" map style) depend on it. | Open Power BI online and check whether "Filled map" is still in the Visualizations pane. If it's gone or shows a deprecation warning, redo both sections with the **Azure Maps** visual (Location → Country; bubble/filled-layer color by "corgis born") and replace the screenshots. Microsoft's conversion guide: https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-conversion |  |
-| 5 | WT1, "Making a New Report" — **superseded by #39: the flow was retired** | Steps depend on exact UI labels: green "New Report" button, "Paste or manually enter data", the 2-vs-4 option screen, "CSV (Preview)", connection name + "Anonymous" authentication, the "Loading Data" screen. | Step through with the corgis URL and update labels and screenshots where they changed. |  |
-| 6 | WT1, rest of walkthrough | File → save to "My workspace", "Edit" button, "Clustered column chart", "Format visual" (paint icon), "Rename for this visual", "Read View". | Same as above. Also check the formatting-panel layout, which Microsoft reshuffles often. |  |
-| 7 | WT2 — see #43 | "Slicer" visual, slicer format options ("between"/"less than"/"greater than"). | Re-run and update screenshots. Microsoft has been adding new slicer types (e.g. "Button slicer"), so the slicer pane and defaults may look different. |  |
-| 8 | WT3, Excel / Power Query (Mac) | "Data → Get Data (Power Query) → Get Data (Power Query)...", "Text/CSV", "Launch Power Query Editor...", "add type conversion as separate step", Add Prefix, Unpivot other columns, "Close & load", Save As → "Online Locations". | Re-run in current Excel for Mac (and Windows if possible). Update menu names and screenshots. |  |
-| 9 | WT3, uploading to Power BI — **superseded by #39: the flow was retired** | "Excel (Preview)" option, "Upload" vs "Browse OneDrive", the "OneDrive cannot link" workaround, sheet-picker preview. | Re-run and update. |  |
-| 10 | WT3 numbering | Steps go Step 1 → Step 2 → **Step 4** → Step 5 (no Step 3). | **HTML copy fixed** (now Step 1 → 4). Still renumber in the Google Doc (see #31). | Done |
+**Walkthrough 1 is now Markdown:** edit `assets/webpages/walkthrough1/PowerBIWalkthrough1BasicBarChart.md`
+directly (same published URL). The old Google Docs export is kept, unpublished, as
+`_PowerBIWalkthrough1BasicBarChart.html`. Don't re-export WT1 from the Google Doc. Then check that the MediaSpace videos linked from Modules 3
+and 4 still match.
 
-## Walkthroughs: checked against Power BI changes since Dec 2025
+**Type** says where each row came from:
+- **Re-run**: steps that depend on exact UI labels; re-run them in the current software.
+- **Power BI change**: checked Nov 24, 2026 against Microsoft Learn and the
+  Power BI monthly feature summaries (the HTML copies were exported Dec 2,
+  2025). Documentation only: nobody has opened the live service, so
+  "confirmed" means "Microsoft says so in writing", not "seen on screen".
+- **Leftover**: sentences that refer to IS445/IS457 course infrastructure
+  (Canvas, SP25 files, Google Data Studio activities) that workshop
+  participants don't have. "Done" ones are fixed in the HTML copies; make the
+  same edits in the Google Doc before you next re-export.
 
-Checked Nov 24, 2026 against Microsoft Learn and the Power BI monthly feature
-summaries. The HTML copies were exported from the Google Docs on Dec 2, 2025.
-This is a documentation check only: nobody has opened the live service, so
-"confirmed" below means "Microsoft says so in writing", not "seen on screen".
-The online service is the only version students can reliably use, so these
-are ordered by how badly they break the walkthroughs.
+### Spans more than one walkthrough
 
-| # | Walkthrough / step | What changed | How sure | Suggested fix | Status |
+| # | Step | Type | Issue | Suggested fix | Status |
 |---|---|---|---|---|---|
-| 39 | WT1 "Making a New Report" (CSV (Preview), Link to file, Anonymous, Preview file data → Create); WT3 "Uploading New Data" (Excel (Preview), Upload / Browse OneDrive, "OneDrive cannot link") | **The whole import flow is gone.** Microsoft retired the "old Excel and CSV import experience" on the Create page on May 31, 2026; models made with it stopped refreshing Jul 31 and became unavailable for queries Aug 31, 2026. The Learn quick-create page now says the Create page offers only "Pick a published semantic model" and "Paste or manually enter data" (so the 4-option screen in WT1 no longer appears), and "If you have a CSV or Excel file, you need to use the paste option". No Learn page documents a way to point the service at a CSV URL any more, so the raw-GitHub-URL option and the "connection name / Anonymous" troubleshooting are dead. | Confirmed (retirement); high (URL path gone) | Two documented routes. **(a) Upload a file:** in My workspace, "New item" (one Learn page says "New") → "Semantic model" → "Excel" or "CSV" → "Browse this device" → the file appears as a semantic model → "More options (...)" → "Create report". The "Upload" button on the My workspace tab does the same upload. **(b) Paste:** "New report" → "Paste or manually enter data", paste the CSV contents into the "Enter data" grid, tick "Use first row as headers". The corgi CSV is 18 KB (limit is 512 KB), but pasted data can't be updated later. Route (a) keeps WT1/WT3 closest to the current text. Neither page says whether a free licence can do (a) in My workspace, so test with a student account first. Rewrite both sections and retake every screenshot from "New report" through the empty editor. |  |
-| 40 | Your instructor example reports (Dashboard1/2/3, SP25) | They were built with the retired import flow, so per the same notice they stopped refreshing Jul 31 and their data became unavailable Aug 31, 2026. The reports may open but show no data, and can't be edited in the browser. | High | Rebuild them with route (a) above as part of the re-run. Replaces #12's "point to the 2026 files". |  |
-| 41 | WT2 "Attempt #2" and WT3 "Plot #2" (Filled map) | Microsoft removed the Bing "Map"/"Filled map" icon from the default visuals list starting with the Oct 2025 release and says the visual is "scheduled for deprecation, with the timeline still being planned". Reports that still contain one get an "Upgrade maps" dialog (documented for Desktop; the service isn't mentioned). The replacement, **Azure Maps**, is GA but "Administrators must enable the Azure map visual in the Power BI Admin Portal under Integration settings". | High (icon gone); unknown (Illinois tenant setting) | First check whether an Azure Maps icon shows in the Visualizations pane on a student account. If it does, rewrite both sections for it: wells are Location, Latitude, Longitude, Legend, Size, Tooltips; turn on "Filled map" under Format visual; colour by measure is "Conditional formatting" in the "Colors" setting (no "fx" wording); basemap styles are road, night, grayscale dark, grayscale light, satellite, satellite road labels, etc. ("Dark" and "Aerial" don't exist). If the icon doesn't show, ask Tech Services to enable it, or cut the map sections (WT2's point, that wide data breaks the map, can be made with the slicer alone). See #4. |  |
-| 42 | WT3 "Let's also add a Slicer for our Date column" | Nov 2026: "Default slicer mode for dates is now 'date picker' (Generally Available)". A date field dropped on a slicer now defaults to a date picker rather than the Between range slider with the "little calendar icon". The summary mirror had only the heading, so the exact look is unconfirmed. | Medium | Re-run and retake the date-slicer screenshot; reword the "calendar icon / scroll bar" sentence to whatever the picker shows. WT2's Years slicer is numeric, so it's unaffected. |  |
-| 43 | WT2 and WT3 slicer icon screenshots | The classic "Slicer" visual still exists and is still GA, but three new slicer visuals were added since the screenshots (Button slicer GA Oct 2025, Input slicer GA Feb 2026, List slicer GA Nov 2026), so the Visualizations pane now shows several slicer icons. The "Slicer settings" options in WT2/WT3 (between / less than / greater than; Vertical list, Single select, Multi-select with CTRL, Show Select all) are documented unchanged for the classic slicer. | High (new icons); medium (settings unchanged) | Make sure the text says the plain "Slicer", and retake the two Visualizations-pane screenshots so students pick the right icon. See #7. |  |
-| 44 | WT1 empty report editor ("Build visuals with your data") | Nov 2026: "Blank reports in the web communicate better next steps (GA)". The empty canvas students see right after creating a report now shows a getting-started panel instead. | High (changed); unknown (what it looks like) | Retake the screenshot and reword "you should see an interface pop up like so". |  |
-| 45 | WT1/WT2 top bar (File, Export, Share, Explore, Subscribe; "Edit" pencil; "Read View") | Sep 2026: "New Report Ribbon on the web (Preview)", turned on with a "Try the new ribbon (preview)" toggle at the top of the page. The wording implies it's off by default, but Microsoft usually flips previews to default later. | Medium | During the re-run, check which bar a fresh student account gets. If the ribbon is on, retake the top-bar screenshots and reword "File" / "Edit" / "Read View". Otherwise tell students not to turn it on. |  |
-| 46 | WT1 "Format visual" pane | Nov 2026 added a "Style presets" dropdown and "Reset all settings to default" / "Reset all style settings to default" at the top of the Format visual pane; Sep 2026 made expanded section headers stick while scrolling. The Visual / General tabs, X-axis / Y-axis / Columns / Title sections, the paintbrush icon and "Rename for this visual" are all still documented. | Medium | Cosmetic. Retake the Format visual screenshots if you're retaking the rest; the steps should still read correctly. See #6. |  |
-| 47 | WT3 Excel for Mac Power Query | Nothing found that changes the Mac steps. The Data tab button is still documented as "Get Data (Power Query)", and Text/CSV is still a Mac source. Microsoft previewed a redesigned "Get Data (Preview)" dialog in 2026, documented for Windows builds; Mac rollout isn't documented. | Low (no change found, but sources are thin) | Still re-run once (see #8). Expect the menus to match; if a "Get Data (Preview)" entry has appeared, tell students to ignore it. |  |
-| 48 | Not checkable from docs | Power BI Home layout and the green "New report" button (Learn still says "New report" is on Home); the Outlook "Apps" panel; the go.illinois.edu/office365 "Install and more" flow; whether Chrome-vs-Firefox advice is still true. | n/a | Check during the re-run (see #5, #21, #26). |  |
+| 39 | WT1 "Making a New Report"; WT3 "Uploading New Data in PowerBI" | Power BI change | **The whole import flow is gone.** Microsoft retired the "old Excel and CSV import experience" on the Create page on May 31, 2026; models made with it stopped refreshing Jul 31 and became unavailable for queries Aug 31, 2026. The Learn quick-create page now says the Create page offers only "Pick a published semantic model" and "Paste or manually enter data" (so the 4-option screen in WT1 no longer appears), and "If you have a CSV or Excel file, you need to use the paste option". No Learn page documents a way to point the service at a CSV URL any more, so the raw-GitHub-URL option and the "connection name / Anonymous" troubleshooting are dead. *How sure: Confirmed (retirement); high (URL path gone).* | Two documented routes. **(a) Upload a file:** in My workspace, "New item" (one Learn page says "New") → "Semantic model" → "Excel" or "CSV" → "Browse this device" → the file appears as a semantic model → "More options (...)" → "Create report". The "Upload" button on the My workspace tab does the same upload. **(b) Paste:** "New report" → "Paste or manually enter data", paste the CSV contents into the "Enter data" grid, tick "Use first row as headers". The corgi CSV is 18 KB (limit is 512 KB), but pasted data can't be updated later. Route (a) keeps WT1/WT3 closest to the current text. Neither page says whether a free licence can do (a) in My workspace, so test with a student account first. Rewrite both sections and retake every screenshot from "New report" through the empty editor. |  |
+| 40 | Instructor example reports (Dashboard1/2/3, SP25) | Power BI change | They were built with the retired import flow, so per the same notice they stopped refreshing Jul 31 and their data became unavailable Aug 31, 2026. The reports may open but show no data, and can't be edited in the browser. *How sure: High.* | Rebuild them with route (a) above as part of the re-run. Replaces #12's "point to the 2026 files". |  |
+| 12 | WT1, WT2, WT3 "Notes for instructors" | Leftover | See #40. Current text: "Example file is the "Dashboard1/2/3, SP25..." file in the "IS457 Prep Materials (SP25)" Workspace" | Point to the 2026 example files/workspace, or remove the note from the student-facing copies. |  |
+| 41 | WT2 "Attempt #2: Adding in a Map Visualization"; WT3 "PowerBI Plot #2: Filled World Map" | Power BI change | Microsoft removed the Bing "Map"/"Filled map" icon from the default visuals list starting with the Oct 2025 release and says the visual is "scheduled for deprecation, with the timeline still being planned". Reports that still contain one get an "Upgrade maps" dialog (documented for Desktop; the service isn't mentioned). The replacement, **Azure Maps**, is GA but "Administrators must enable the Azure map visual in the Power BI Admin Portal under Integration settings". *How sure: High (icon gone); unknown (Illinois tenant setting).* | First check whether an Azure Maps icon shows in the Visualizations pane on a student account. If it does, rewrite both sections for it: wells are Location, Latitude, Longitude, Legend, Size, Tooltips; turn on "Filled map" under Format visual; colour by measure is "Conditional formatting" in the "Colors" setting (no "fx" wording); basemap styles are road, night, grayscale dark, grayscale light, satellite, satellite road labels, etc. ("Dark" and "Aerial" don't exist). If the icon doesn't show, ask Tech Services to enable it, or cut the map sections (WT2's point, that wide data breaks the map, can be made with the slicer alone). See #4. |  |
+| 4 | WT2 & WT3 Filled map sections | Re-run | See #41 for what the docs say. **Microsoft is retiring the Bing-based Map / Filled map visuals in favor of the Azure Maps visual.** No firm removal date has been published, but third-party reports say it was deprecated around mid/late 2025. WT2's "Attempt #2: Adding in a Map Visualization" and all of WT3's "PowerBI Plot #2: Filled World Map" (Location field, tooltips, `fx` gradient conditional formatting, "Dark"/"Aerial" map style) depend on it. | Open Power BI online and check whether "Filled map" is still in the Visualizations pane. If it's gone or shows a deprecation warning, redo both sections with the **Azure Maps** visual (Location → Country; bubble/filled-layer color by "corgis born") and replace the screenshots. Microsoft's conversion guide: https://learn.microsoft.com/en-us/azure/azure-maps/power-bi-visual-conversion |  |
+| 43 | WT2 & WT3 slicer screenshots | Power BI change | The classic "Slicer" visual still exists and is still GA, but three new slicer visuals were added since the screenshots (Button slicer GA Oct 2025, Input slicer GA Feb 2026, List slicer GA Nov 2026), so the Visualizations pane now shows several slicer icons. The "Slicer settings" options in WT2/WT3 (between / less than / greater than; Vertical list, Single select, Multi-select with CTRL, Show Select all) are documented unchanged for the classic slicer. *How sure: High (new icons); medium (settings unchanged).* | Make sure the text says the plain "Slicer", and retake the two Visualizations-pane screenshots so students pick the right icon. See #7. |  |
+| 45 | WT1 & WT2 report top bar (File, Export, Share, "Edit", "Read View") | Power BI change | Sep 2026: "New Report Ribbon on the web (Preview)", turned on with a "Try the new ribbon (preview)" toggle at the top of the page. The wording implies it's off by default, but Microsoft usually flips previews to default later. *How sure: Medium.* | During the re-run, check which bar a fresh student account gets. If the ribbon is on, retake the top-bar screenshots and reword "File" / "Edit" / "Read View". Otherwise tell students not to turn it on. |  |
+| 48 | Not checkable from docs | Power BI change | Power BI Home layout and the green "New report" button (Learn still says "New report" is on Home); the Outlook "Apps" panel; the go.illinois.edu/office365 "Install and more" flow; whether Chrome-vs-Firefox advice is still true. *How sure: n/a.* | Check during the re-run (see #5, #21, #26). |  |
+
+### Walkthrough 1: Basic Bar Chart
+
+| # | Step | Type | Issue | Suggested fix | Status |
+|---|---|---|---|---|---|
+| 11 | Summary | Leftover | Current text: "...similar barchart with the corgis dataset to the one we made in Google Data Studio in prior weeks." | "...a simple barchart with the corgis dataset." | Done |
+| 13 | "Opening up PowerBI"; "Workspaces, Reports, and Data Models" | Leftover | Current text: "...we will be using the online version only for this class." / "For the purposes of this course..." / "For the purposes of this class..." | "class"/"course" → "workshop". | Done |
+| 14 | "Opening up PowerBI" (link to PowerBI online) | Leftover | Current text: "This link is also under "PowerBI resources" at the top of our Canvas page." | "This link is also on the syllabus and the Module 1 and Module 3 pages of the workshop website." | Done |
+| 15 | "Workspaces, Reports, and Data Models" | Leftover | Current text: "...you all will have access to our class workspace (view only) to get the example PowerBI files." | Remove, or describe how workshop participants get the example files. |  |
+| 5 | "Making a New Report" | Re-run | **Superseded by #39: this flow was retired.** Steps depend on exact UI labels: green "New Report" button, "Paste or manually enter data", the 2-vs-4 option screen, "CSV (Preview)", connection name + "Anonymous" authentication, the "Loading Data" screen. | Step through with the corgis URL and update labels and screenshots where they changed. |  |
+| 16 | "Making a New Report" (CSV options) | Leftover | Current text: CSV options: "upload the CSV file that you downloaded from the prior Google Data Studio activity" / "Upload the CSV file linked on Canvas" | Replace both with "download the CSV linked under 'Data' on the Module 3 page and upload it." | Done |
+| 44 | Empty report editor ("Build visuals with your data") | Power BI change | Nov 2026: "Blank reports in the web communicate better next steps (GA)". The empty canvas students see right after creating a report now shows a getting-started panel instead. *How sure: High (changed); unknown (what it looks like).* | Retake the screenshot and reword "you should see an interface pop up like so". |  |
+| 17 | Saving the report | Leftover | Current text: "give it a useful name (Like "Dashboard1, SP25)" (also later: "Dashboard1, SP25") | Use a semester-neutral name such as "Dashboard1". (The missing closing quote is fixed in the HTML copy; see #31.) |  |
+| 6 | Saving, "Edit", and "Make a Bar Chart" | Re-run | File → save to "My workspace", "Edit" button, "Clustered column chart", "Format visual" (paint icon), "Rename for this visual", "Read View". | Same as above. Also check the formatting-panel layout, which Microsoft reshuffles often. |  |
+| 46 | "Format visual" pane | Power BI change | Nov 2026 added a "Style presets" dropdown and "Reset all settings to default" / "Reset all style settings to default" at the top of the Format visual pane; Sep 2026 made expanded section headers stick while scrolling. The Visual / General tabs, X-axis / Y-axis / Columns / Title sections, the paintbrush icon and "Rename for this visual" are all still documented. *How sure: Medium.* | Cosmetic. Retake the Format visual screenshots if you're retaking the rest; the steps should still read correctly. See #6. |  |
+
+### Walkthrough 2: Beginning Interactivity
+
+| # | Step | Type | Issue | Suggested fix | Status |
+|---|---|---|---|---|---|
+| 18 | "Review from last time" | Leftover | Current text: "A few things we didn't do (that we did in Google Data Studio) were add some interactive filtering..." | Drop the Google Data Studio clause. | Done |
+| 7 | "Adding Slider for Years: Introduction to Slicers" | Re-run | See #43. "Slicer" visual, slicer format options ("between"/"less than"/"greater than"). | Re-run and update screenshots. Microsoft has been adding new slicer types (e.g. "Button slicer"), so the slicer pane and defaults may look different. |  |
+
+### Walkthrough 3: Formatting Data for Better Viz
+
+| # | Step | Type | Issue | Suggested fix | Status |
+|---|---|---|---|---|---|
+| 19 | "Data Organization – What we have and what we need" | Leftover | Current text: "...proper date formatting (just like we did with GDS through Google Sheets)." | Drop the parenthetical. | Done |
+| 20 | Step 1: Download original CSV file | Leftover | Current text: "...or downloading from the course Canvas site." | "...or from the 'Data' link on the Module 3/4 page of the workshop website." | Done |
+| 8 | Steps 2–4: Excel / Power Query (Mac) | Re-run | "Data → Get Data (Power Query) → Get Data (Power Query)...", "Text/CSV", "Launch Power Query Editor...", "add type conversion as separate step", Add Prefix, Unpivot other columns, "Close & load", Save As → "Online Locations". | Re-run in current Excel for Mac (and Windows if possible). Update menu names and screenshots. |  |
+| 47 | Steps 2–4: Excel / Power Query (Mac) | Power BI change | Nothing found that changes the Mac steps. The Data tab button is still documented as "Get Data (Power Query)", and Text/CSV is still a Mac source. Microsoft previewed a redesigned "Get Data (Preview)" dialog in 2026, documented for Windows builds; Mac rollout isn't documented. *How sure: Low (no change found, but sources are thin).* | Still re-run once (see #8). Expect the menus to match; if a "Get Data (Preview)" entry has appeared, tell students to ignore it. |  |
+| 10 | Step numbering | Re-run | Steps go Step 1 → Step 2 → **Step 4** → Step 5 (no Step 3). | **HTML copy fixed** (now Step 1 → 4). Still renumber in the Google Doc (see #31). | Done |
+| 9 | "Uploading New Data in PowerBI" | Re-run | **Superseded by #39: this flow was retired.** "Excel (Preview)" option, "Upload" vs "Browse OneDrive", the "OneDrive cannot link" workaround, sheet-picker preview. | Re-run and update. |  |
+| 42 | Plot #1: "Let's also add a Slicer for our Date column" | Power BI change | Nov 2026: "Default slicer mode for dates is now 'date picker' (Generally Available)". A date field dropped on a slicer now defaults to a date picker rather than the Between range slider with the "little calendar icon". The summary mirror had only the heading, so the exact look is unconfirmed. *How sure: Medium.* | Re-run and retake the date-slicer screenshot; reword the "calendar icon / scroll bar" sentence to whatever the picker shows. WT2's Years slicer is numeric, so it's unaffected. |  |
 
 Sources: Microsoft's retirement notice (summarised at distinctcount.com and magnetismsolutions.com; the original at powerbi.microsoft.com blocks automated readers), Learn "Create quick reports in the Power BI service" (updated Nov 20, 2026), Learn "Create a report from an Excel file" (Nov 20, 2026), Learn "Data sources for the Power BI service" (Nov 12, 2026), Learn "Overview of map visualizations" (Jan 6, 2026), Learn "Azure Maps visual: filled map" and "conversion" pages, Power BI Desktop release-notes archive (Oct 2025), and the Sep and Nov 2026 Power BI feature summaries (via d365hub.com and decisive.systems mirrors).
-
-## Walkthroughs: leftovers from the semester course
-
-These sentences refer to IS445/IS457 course infrastructure (Canvas, SP25
-files, Google Data Studio activities) that workshop participants don't have.
-Already fixed in the HTML copies; make the same edits in the Google Doc before you next re-export.
-
-| # | Walkthrough | Current text | Suggested fix | Status |
-|---|---|---|---|---|
-| 11 | WT1 summary | "...similar barchart with the corgis dataset to the one we made in Google Data Studio in prior weeks." | "...a simple barchart with the corgis dataset." | Done |
-| 12 | WT1, WT2, WT3 "Notes for instructors" — see #40 | "Example file is the "Dashboard1/2/3, SP25..." file in the "IS457 Prep Materials (SP25)" Workspace" | Point to the 2026 example files/workspace, or remove the note from the student-facing copies. |  |
-| 13 | WT1 | "...we will be using the online version only for this class." / "For the purposes of this course..." / "For the purposes of this class..." | "class"/"course" → "workshop". | Done |
-| 14 | WT1 | "This link is also under "PowerBI resources" at the top of our Canvas page." | "This link is also on the syllabus and the Module 1 and Module 3 pages of the workshop website." | Done |
-| 15 | WT1 | "...you all will have access to our class workspace (view only) to get the example PowerBI files." | Remove, or describe how workshop participants get the example files. |  |
-| 16 | WT1 | CSV options: "upload the CSV file that you downloaded from the prior Google Data Studio activity" / "Upload the CSV file linked on Canvas" | Replace both with "download the CSV linked under 'Data' on the Module 3 page and upload it." | Done |
-| 17 | WT1 | "give it a useful name (Like "Dashboard1, SP25)" (also later: "Dashboard1, SP25") | Use a semester-neutral name such as "Dashboard1". (The missing closing quote is fixed in the HTML copy; see #31.) |  |
-| 18 | WT2 | "A few things we didn't do (that we did in Google Data Studio) were add some interactive filtering..." | Drop the Google Data Studio clause. | Done |
-| 19 | WT3 | "...proper date formatting (just like we did with GDS through Google Sheets)." | Drop the parenthetical. | Done |
-| 20 | WT3, Step 1 | "...or downloading from the course Canvas site." | "...or from the 'Data' link on the Module 3/4 page of the workshop website." | Done |
 
 ## Links and setup steps to verify by hand
 
@@ -104,9 +124,9 @@ changed.
 | 32 | Modules 3 & 4 → Data | The corgi dataset's "scraped using Beautiful Soup" and "further processed in Python" links pointed to `UIUC-iSchool-DataViz/spring2020`, which no longer exists (404). I kept the wording and removed the dead links. IS445 (`week09/index.md`, `week13/index.md`) has the same dead links. | If you still have `grabCorgData_subpages.py` / `calc_corgData.ipynb`, put them somewhere public (e.g. the `is445_data` repo) and restore the links here and in IS445. | Ignoring - DONE |
 | 33 | Lecture 2.1, chart-types slide | The image was hotlinked from `formations.imt-atlantique.fr`, a domain that no longer resolves (and has no Wayback copy). The slide now uses the local copy already in `module02/images/types_of_charts/charts_types.jpg`, with a "Source: online-behavior.com" line added, based on the README in that folder. | Confirm the source credit is right. | DONE |
 | 34 | Lecture 2.1, other hotlinked images | The 12 perception images (csc2.ncsu.edu), the GeeksforGeeks Tufte infographic and the YouTube data-ink thumbnail still load from their original sites, but each `<img>` now has an `onerror` fallback to a local copy in `module02/images/healey_pp/` or `module02/images/tufte/` (tested: a broken remote URL swaps to the local file). Each slide has a source line, and each folder has a README with the original URLs. | Nothing. | Done |
-| 35 | Lecture 1.0 `date:` | Lectures are now actually sorted by date (the layouts used a non-existent `sorted` filter, so order had been by filename). Lecture 1.0 was dated *after* 1.1, so I changed its date from 2025-09-25 to 2025-08-27 to keep it first. | Keep the order in mind if you change lecture dates (#3). |  |
-| 36 | Optional activity screenshots | `module04/images/click_on_report.png` shows the "IS457 Prep Materials (SP25)" workspace; `include_data_from_report.png` shows your browser tabs and bookmarks bar (Canvas, PrairieLearn, IS445/IS457 links). | Optional: retake both in a neutral workspace or browser window. |  |
-| 37 | Lecture 2.1 speaker notes | The notes after the data-to-viz `<embed>` slides depend on that site allowing itself to be embedded. It loads today, but if the slide ever shows a blank frame, link to the site instead. | Check during your run-through. |  |
+| 35 | Lecture 1.0 `date:` | Lectures are now actually sorted by date (the layouts used a non-existent `sorted` filter, so order had been by filename). Lecture 1.0 was dated *after* 1.1, so I changed its date from 2025-09-25 to 2025-08-27 to keep it first. | Keep the order in mind if you change lecture dates (#3). | Ignoring - DONE |
+| 36 | Optional activity screenshots | `module04/images/click_on_report.png` shows the "IS457 Prep Materials (SP25)" workspace; `include_data_from_report.png` shows your browser tabs and bookmarks bar (Canvas, PrairieLearn, IS445/IS457 links). | Optional: retake both in a neutral workspace or browser window. | Ignoring - DONE |
+| 37 | Lecture 2.1 speaker notes | The notes after the data-to-viz `<embed>` slides depend on that site allowing itself to be embedded. It loads today, but if the slide ever shows a blank frame, link to the site instead. | Check during your run-through. | Ignoring - DONE |
 
 ## Alt text to review
 
@@ -270,7 +290,7 @@ I wrote all of the alt text below, using no tools beyond viewing each image and 
 - Module 3 and 4 pages: the HTML walkthrough links were broken (`/module03/w1html`) because `_layouts/week.html` had no `webpage` link type. Added it.
 - Syllabus: the Lecture 1.0 link pointed to `lecture1p0.html`; it's now `lecture01p0.html`.
 - Lecture 1.0: the `go.illinois.edu/office365` links had no `https://`, so they resolved as relative links. Fixed. The speaker notes on the last slide were indented and could show on the slide. Fixed.
-- `_layouts/lecture.html`: replaced the dead Font Awesome CSS link (maxcdn, 404) with cdnjs 5.14.0. Removed two commented-out copies of `{{page.content}}` that duplicated every slide deck into the page source, and removed a stray `</style>` tag.
+- `_layouts/lecture.html`: replaced the dead Font Awesome CSS link (maxcdn, 404) with cdnjs 5.14.0. Removed two commented-out copies of `{% raw %}{{page.content}}{% endraw %}` that duplicated every slide deck into the page source, and removed a stray `</style>` tag.
 - `_layouts/index.html` + `_layouts/week.html`: `sorted` → `sort`, so lectures are really ordered by date (see #35).
 - Alt text: 46 lecture `<img>` tags (37 distinct images), 95 walkthrough images (2 in WT1 already had your alt text and were kept), `alt=""` on decorative module icons. Every `<img>` on the built site now has an `alt` attribute.
 - Lecture 2.1: invalid `</br>` → `<br>`; chart-types image is now local (#33).
