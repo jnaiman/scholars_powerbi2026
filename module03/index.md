@@ -22,7 +22,7 @@ examples:
 data:
   - filename: corgs_per_country_over_time_columns_2020.csv
     type: dataLink
-    title: Corgis per country over time 
+    title: Corgis per country over time (CSV)
     description: This dataset is from the <a href="http://cardiped.net/">Cardigan Archives</a> and scraped using Beautiful Soup in Python and further processed in Python into this form.
     link: https://raw.githubusercontent.com/UIUC-iSchool-DataViz/is445_data/main/corgs_per_country_over_time_columns_2020.csv
 ---

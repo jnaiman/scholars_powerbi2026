@@ -49,20 +49,11 @@ Be sure you are using the Chrome browser for this exercise! (Other browsers may 
 
 With our UIUC microsoft account, we all have access to the web version of PowerBI. If you're on Windows, you can also download a Desktop version with slightly more options, but *we will be using the online version only for this workshop*.
 
-If you're in your outlook mail online, you can find the PowerBI app by clicking on the "Apps" logo on the left-panel:
-
-<div class="img-annot">
-  <img style="border:1px solid #000000" src="images/image7.png" width="281" alt="Outlook on the web with the Apps icon selected in the left panel, opening a 'Find an app' panel of Microsoft apps; the cursor hovers over the Power BI icon, labeled 'Power BI'.">
-  <span class="note side" style="top:18.8%">Search for "power" in the "Find an app" search bar and it should pop up if you don't see the icon right away.</span>
-</div>
-
-You can right-click and "Pin" the PowerBI app for easy access:
-
-<img style="border:1px solid #000000" src="images/image25.png" width="184" alt="Pinning the PowerBI web app so it shows on your left sidebar in Outlook online.">
-
-Alternatively, you can click on the link for PowerBI online and then just make sure you sign in with your UIUC credentials: [https://app.fabric.microsoft.com/home?experience=power-bi](https://app.fabric.microsoft.com/home?experience=power-bi)
+Open PowerBI online in its own browser tab using this link, and sign in with your UIUC credentials: [https://app.fabric.microsoft.com/home?experience=power-bi](https://app.fabric.microsoft.com/home?experience=power-bi)
 
 This link is also on the syllabus and the Module 1 and Module 3 pages of the workshop website.
+
+**Important: Do Not open PowerBI from the "Apps" panel in Outlook.** That opens PowerBI *inside* Outlook, where you can't load any data: options like "Get data" and "Paste or manually enter data" are greyed out, and the OneDrive button does nothing. If the Outlook mail sidebar is still showing on the left of your screen, you're in the wrong place. Use the link above instead.
 
 Once opened you should see something like the following (though you may/may not have any Reports/Workspaces listed if this is your first time opening PowerBI):
 
@@ -122,20 +113,20 @@ After this, you should see a "Loading Data" screen that takes a moment to get go
 
 The first thing we want to do is change the name of our report. Click on the "File" option.
 
-Then save it in "My workspace" and give it a useful name (Like "Dashboard1, SP25").
+Then save it in "My workspace" and give it a useful name (Like "Dashboard1").
 
-<img style="border:1px solid #000000" src="images/image13.png" width="624" alt="'Save your report' dialog with 'My workspace' selected and 'Dashboard1, SP25' entered as the report name, plus 'Save' and 'Cancel' buttons.">
+<img style="border:1px solid #000000" src="images/image13_sch.png" width="624" alt="'Save your report' dialog with 'My workspace' selected and 'Dashboard1' entered as the report name, plus 'Save' and 'Cancel' buttons.">
 
 This should automatically give you the "View" of your report, but there is nothing there just yet!
 
 <div class="img-annot">
-  <img style="border:1px solid #000000" src="images/image26.png" width="237" alt="Report toolbar with the pencil 'Edit' button.">
+  <img style="border:1px solid #000000" src="images/new_editbutton.png" width="400" alt="Report toolbar with the pencil 'Edit' button.">
   <span class="note side" style="top:32.3%">Click on the "Edit" button in the top bar to be able to edit your report.</span>
 </div>
 
-This should take you back to your original view, but with the name of the report changed to "Dashboard1, SP25":
+This should take you back to your original view, but with the name of the report changed to "Dashboard1":
 
-<img style="border:1px solid #000000" src="images/image21.png" width="624" alt="Empty Power BI report editor now titled 'Dashboard1, SP25' at the top and in the left navigation bar, with the Filters, Visualizations, and Data panes.">
+<img style="border:1px solid #000000" src="images/image21.png" width="624" alt="Empty Power BI report editor now titled 'Dashboard1' at the top and in the left navigation bar, with the Filters, Visualizations, and Data panes.">
 
 ## Make a Bar Chart
 
