@@ -353,6 +353,8 @@
 
 <p><img style="border:1px solid #000000" src="images/image53.png" width="501" alt="Excel sheet with the loaded long-format table in three columns: Date, Country and corgis born." /></p>
 
+<p><strong>Be sure to rename the sheet something memorable for ease of uploading in next steps.</strong></p>
+
 <h2 id="saving-your-data-for-powerbi">Saving your Data for PowerBI</h2>
 
 <p>One important final step is to save our new table – we can’t forget this important step!</p>
@@ -448,54 +450,81 @@
 
 <p><img style="border:1px solid #000000" src="images/image29.png" width="347" alt="Bar chart 'Sum of corgis born by Year and Country' with Australia, Austria and Belarus selected in the Country slicer below, each shown in a different color." /></p>
 
-<p>Neat! Let’s also add a Slicer for our Date column as well for good measure:</p>
+<p>Neat! We can also play around with more styles of this slider, like changing it into a dropdown or button slider instead.</p>
+
+<p>Let’s also add a Slicer for our Date column as well for good measure:</p>
 
 <p><img style="border:1px solid #000000" src="images/image19.png" width="624" alt="Dashboard with a new Date slicer (12/30/1948 to 1/1/2020) whose calendar icon is highlighted, next to the Country slicer and the three-country bar chart." /></p>
 
 <p>We’ll note that now we can click on the little calendar icon to get a calendar picker as well as use the scroll bar to select time ranges. This is because we have reformatted our “Years” to “Dates” as a date-type object.</p>
 
-<h3 id="powerbi-plot-2-filled-world-map">PowerBI Plot #2: Filled World Map</h3>
+<h3 id="powerbi-plot-2-mapping-options">PowerBI Plot #2: Mapping Options</h3>
 
-<p>Let’s finish up our new dashboard by adding in a world map to show where the countries are in relation to each other.</p>
+<details>
+  <summary><strong>Option 1: Filled World Map (soon to retire)</strong> (click to expand)</summary>
 
-<div class="wt-row text-left">
+  <p>Let’s finish up our new dashboard by adding in a world map to show where the countries are in relation to each other.</p>
+
+  <div class="wt-row text-left">
   <div class="wt-col" style="--pt:57px">
     <p>There are several map options, but let's click the "Filled map" (aka choropleth) map option:</p>
   </div>
   <img style="border:1px solid #000000" src="images/image26.png" width="279" alt="Visualizations pane with the 'Filled map' icon hovered and its tooltip showing." />
 </div>
 
-<p>Add the “Country” column as the Location, and add the “corgis born” column to the tool tips (it will automatically change to “Sum of corgis born”):</p>
+  <p>Add the “Country” column as the Location, and add the “corgis born” column to the tool tips (it will automatically change to “Sum of corgis born”):</p>
 
-<p><img style="border:1px solid #000000" src="images/image49.png" width="624" alt="Filled map titled 'Sum of corgis born by Country' with Australia and parts of Europe shaded, alongside the bar chart and slicers; 'Country' in the Location well and 'Sum of corgis born' in the Tooltips well are highlighted." /></p>
+  <p><img style="border:1px solid #000000" src="images/image49.png" width="624" alt="Filled map titled 'Sum of corgis born by Country' with Australia and parts of Europe shaded, alongside the bar chart and slicers; 'Country' in the Location well and 'Sum of corgis born' in the Tooltips well are highlighted." /></p>
 
-<p>We notice that the 3 countries highlighted by our Country slicer show up on our map and if we hover over one of the selected countries, the total number of corgis born in that country appears:</p>
+  <p>We notice that the 3 countries highlighted by our Country slicer show up on our map and if we hover over one of the selected countries, the total number of corgis born in that country appears:</p>
 
-<p><img style="border:1px solid #000000" src="images/image47.png" width="432" alt="Map tooltip over Australia reading 'Country Australia' and 'Sum of corgis born 891'." /></p>
+  <p><img style="border:1px solid #000000" src="images/image47.png" width="432" alt="Map tooltip over Australia reading 'Country Australia' and 'Sum of corgis born 891'." /></p>
 
-<p>The last thing we want to do is to map the number of corgis born not just to the tooltip, but also to a color gradient displayed on the map.</p>
+  <p>The last thing we want to do is to map the number of corgis born not just to the tooltip, but also to a color gradient displayed on the map.</p>
 
-<div class="wt-row text-left">
+  <div class="wt-row text-left">
   <div class="wt-col" style="--pt:72px">
     <p>To do this, we need to apply <a href="https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-filled-maps-choropleths?tabs=powerbi-desktop">conditional formatting</a>. First, click on the "Format visual" tab and then expand the "Colors" dropdown. You should see a "fx" type symbol – this means "function" or where we can make the colors follow a function of one of our variables:</p>
   </div>
   <img style="border:1px solid #000000" src="images/image8.png" width="196" alt="Format visual pane for the map with 'Fill colors' &gt; 'Colors' expanded and the 'fx' button next to the Default color highlighted." />
 </div>
 
-<p>Once you click on this button, you’ll see some options for how to format the color style. Select “Gradient” and expand the data entry to be able to select “corgis born” as the field to base the colormap on:</p>
+  <p>Once you click on this button, you’ll see some options for how to format the color style. Select “Gradient” and expand the data entry to be able to select “corgis born” as the field to base the colormap on:</p>
 
-<p><img style="border:1px solid #000000" src="images/image44.png" width="481" alt="'Default color - Fill colors - Colors' dialog with Format style 'Gradient' and field 'Sum of corgis born' highlighted, running from a light blue lowest value to a dark blue highest value." /></p>
+  <p><img style="border:1px solid #000000" src="images/image44.png" width="481" alt="'Default color - Fill colors - Colors' dialog with Format style 'Gradient' and field 'Sum of corgis born' highlighted, running from a light blue lowest value to a dark blue highest value." /></p>
 
-<div class="wt-row text-left">
+  <div class="wt-row text-left">
   <div class="wt-col" style="--pt:72px">
     <p>While this map now shows the color as a function of the number of corgis born in total in each country, it is hard to see on the current default map:</p>
   </div>
   <img style="border:1px solid #000000" src="images/image32.png" width="351" alt="Filled map after applying the gradient, where the shaded countries are pale and hard to see against the light default basemap." />
 </div>
 
-<p>Try something like “Dark” or “Aerial” style under the Map settings visual formatting options to make an easier to parse map:</p>
+  <p>Try something like “Dark” or “Aerial” style under the Map settings visual formatting options to make an easier to parse map:</p>
 
-<p><img style="border:1px solid #000000" src="images/image34.png" width="624" alt="Dashboard with the filled map switched to the 'Aerial' style under Map settings &gt; Style, so Australia and the European countries stand out in blue on a dark satellite map." /></p>
+  <p><img style="border:1px solid #000000" src="images/image34.png" width="624" alt="Dashboard with the filled map switched to the 'Aerial' style under Map settings &gt; Style, so Australia and the European countries stand out in blue on a dark satellite map." /></p>
+
+</details>
+
+<details open="">
+  <summary><strong>Option 2: Azure Map</strong> (click to expand)</summary>
+
+  <div class="wt-row text-left">
+  <div class="wt-col" style="--pt:57px">
+    <p>There are several map options, but let's click the "Azure Map" map option:</p>
+  </div>
+  <img style="border:1px solid #000000" src="images/azuremap.png" width="279" alt="Visualizations pane with the 'Filled map' icon hovered and its tooltip showing." />
+</div>
+
+  <p>Add the “Country” column as the Location, and add the “corgis born” column to the “Size” (it will automatically change to “Sum of corgis born”):</p>
+
+  <p><img style="border:1px solid #000000" src="images/newmapazure.png" width="624" alt="Filled map titled 'Sum of corgis born by Country' with Australia and parts of Europe shaded, alongside the bar chart and slicers; 'Country' in the Location well and 'Sum of corgis born' in the Tooltips well are highlighted." /></p>
+
+  <p>We note that if we hover over a dot, we get a little tooltip with info about all of the corgis born in a particular country and if we click on that dot, the part of the barchart associated with that country is highlighted, assuming we have one of the countries selected from our first country-selection slider.</p>
+
+</details>
+
+<p><br /></p>
 
 <p>There are several other steps that we should take before calling this our “final” dashboard including things like: updating font sizes, changing x/y axis and title names, etc. These are left as an exercise for the reader.</p>
 

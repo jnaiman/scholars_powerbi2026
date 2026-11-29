@@ -245,6 +245,8 @@ Your Excel spreadsheet should now look like:
 
 <img style="border:1px solid #000000" src="images/image53.png" width="501" alt="Excel sheet with the loaded long-format table in three columns: Date, Country and corgis born.">
 
+**Be sure to rename the sheet something memorable for ease of uploading in next steps.**
+
 ## Saving your Data for PowerBI
 
 One important final step is to save our new table -- we can't forget this important step!
@@ -340,13 +342,18 @@ Let's re-try our plot with multiple countries selected:
 
 <img style="border:1px solid #000000" src="images/image29.png" width="347" alt="Bar chart 'Sum of corgis born by Year and Country' with Australia, Austria and Belarus selected in the Country slicer below, each shown in a different color.">
 
-Neat! Let's also add a Slicer for our Date column as well for good measure:
+Neat! We can also play around with more styles of this slider, like changing it into a dropdown or button slider instead. 
+
+Let's also add a Slicer for our Date column as well for good measure:
 
 <img style="border:1px solid #000000" src="images/image19.png" width="624" alt="Dashboard with a new Date slicer (12/30/1948 to 1/1/2020) whose calendar icon is highlighted, next to the Country slicer and the three-country bar chart.">
 
 We'll note that now we can click on the little calendar icon to get a calendar picker as well as use the scroll bar to select time ranges. This is because we have reformatted our "Years" to "Dates" as a date-type object.
 
-### PowerBI Plot #2: Filled World Map
+### PowerBI Plot #2: Mapping Options
+
+<details markdown="1">
+<summary><strong>Option 1: Filled World Map (soon to retire)</strong> (click to expand)</summary>
 
 Let's finish up our new dashboard by adding in a world map to show where the countries are in relation to each other.
 
@@ -388,5 +395,28 @@ Once you click on this button, you'll see some options for how to format the col
 Try something like "Dark" or "Aerial" style under the Map settings visual formatting options to make an easier to parse map:
 
 <img style="border:1px solid #000000" src="images/image34.png" width="624" alt="Dashboard with the filled map switched to the 'Aerial' style under Map settings > Style, so Australia and the European countries stand out in blue on a dark satellite map.">
+
+</details>
+
+
+<details markdown="1" open>
+<summary><strong>Option 2: Azure Map</strong> (click to expand)</summary>
+
+<div class="wt-row text-left">
+  <div class="wt-col" style="--pt:57px">
+    <p>There are several map options, but let's click the "Azure Map" map option:</p>
+  </div>
+  <img style="border:1px solid #000000" src="images/azuremap.png" width="279" alt="Visualizations pane with the 'Filled map' icon hovered and its tooltip showing.">
+</div>
+
+Add the "Country" column as the Location, and add the "corgis born" column to the "Size" (it will automatically change to "Sum of corgis born"):
+
+<img style="border:1px solid #000000" src="images/newmapazure.png" width="624" alt="Filled map titled 'Sum of corgis born by Country' with Australia and parts of Europe shaded, alongside the bar chart and slicers; 'Country' in the Location well and 'Sum of corgis born' in the Tooltips well are highlighted.">
+
+We note that if we hover over a dot, we get a little tooltip with info about all of the corgis born in a particular country and if we click on that dot, the part of the barchart associated with that country is highlighted, assuming we have one of the countries selected from our first country-selection slider.
+
+</details>
+
+<br/>
 
 There are several other steps that we should take before calling this our "final" dashboard including things like: updating font sizes, changing x/y axis and title names, etc. These are left as an exercise for the reader.
