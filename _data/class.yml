@@ -17,6 +17,10 @@
 #     `examples:` list in module*/index.md).  To link a file in this repo from
 #     there, use `type: github` with `link:` set to the path inside the repo
 #     (e.g. assets/pdfs/foo.pdf) -- the layouts build the full GitHub URL.
+#     Downloadable files (e.g. .pbix) go in a `files:` list, shown in a "Files"
+#     section after Data.  `type: file` takes `link:` as a path from the site
+#     root (e.g. assets/webpages/walkthrough1/files/foo.pbix); `type: fileLink`
+#     takes a full URL.
 #
 #   * lecture slides (module*/lecture*.md):
 #     Liquid does NOT work there (reveal.js gets the raw markdown), so use the

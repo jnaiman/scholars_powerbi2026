@@ -25,6 +25,12 @@ data:
     title: Corgis per country over time (CSV)
     description: This dataset is from the <a href="http://cardiped.net/">Cardigan Archives</a> and scraped using Beautiful Soup in Python and further processed in Python into this form.
     link: https://raw.githubusercontent.com/UIUC-iSchool-DataViz/is445_data/main/corgs_per_country_over_time_columns_2020.csv
+files:
+  - filename: MyFirstDashboard.pbix
+    type: file
+    title: Corgis per country over time, already loaded in PowerBI (.pbix)
+    description: A PowerBI file with the corgi data already loaded. Download it, then in PowerBI online go to "My workspace" → "Import" and upload it from your computer.
+    link: assets/webpages/walkthrough1/files/MyFirstDashboard.pbix
 ---
 
 # Getting Started with PowerBI

@@ -164,6 +164,33 @@ layout: default
         </article>
         {% endfor %}
 
+
+	<!-- Files: downloadable files (e.g. .pbix), listed under `files:` in the
+	     module's front matter.  type: file     -> link is a path from the site root
+	                                type: fileLink -> link is a full URL -->
+	{% if page.files %}
+        <h2 class="subtitle">Files</h2>
+	{% endif %}
+        {% for file in page.files %}
+        <article class="media">
+            <figure class="media-left">
+                <span class="icon is-large"><i class="fas fa-3x fa-file-download"></i></span>
+            </figure>
+            <div class="media-content">
+                <p>
+		  {% if file.type == "fileLink" %}
+                   <a href="{{ file.link }}">{{ file.title }}</a>
+		  {% else %}
+                   <a href="{{ "/" | append: file.link | relative_url }}">{{ file.title }}</a>
+		  {% endif %}
+                </p>
+                <p>
+                    {{ file.description }}
+                </p>
+            </div>
+        </article>
+        {% endfor %}
+
 	
 	<!-- don't include assignments if not there -->
 	{% assign hasAssignments = "NO" %}
