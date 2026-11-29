@@ -115,6 +115,8 @@ when it opens up, you should see an interface that looks something like the foll
 
 Unless you have worked here before, you probably won't have anything listed like my very informationally-named "MessingAround1" report shown at the bottom of this screen
 
+You may also have different sets of "Recommended" than listed here.
+
 ---
 
 ## How to get setup on PowerBI
@@ -134,7 +136,17 @@ other browsers *may* work, but Firefox was a bit buggy for me
 
 ## Changing the language on PowerBI
 
-<img src="images/powerbi/selectlanguage1.png" width="90%" style='border:1px solid #000000' alt="Click on the 'gear' symbol and then on 'General' tab">
+<img src="images/powerbi/new_settings_fa26.png" width="90%" style='border:1px solid #000000' alt="Click on the 'gear' symbol and then on 'General' tab">
+
+notes:
+
+this may have changed with an update to the interface!
+
+---
+
+## Changing the language on PowerBI
+
+<img src="images/powerbi/new_settings_fa26.png" width="90%" style='border:1px solid #000000' alt="Click on the 'gear' symbol and then on 'General' tab">
 
 <img src="images/powerbi/selectlanguage2.png" width="90%" style='border:1px solid #000000' alt="Click on the 'select language' button to select the language">
 
