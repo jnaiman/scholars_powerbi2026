@@ -74,7 +74,7 @@ Let's assume we want to put our plot on top and our controls on the bottom:
 ### Adding Slider for Years: Introduction to Slicers
 
 <div class="img-annot">
-  <img style="border:1px solid #000000" src="images/image7.png" width="158" alt="Visualizations pane under 'Build visual' with the Slicer icon (a small table with a funnel) outlined in red.">
+  <img style="border:1px solid #000000" src="images/newlicer.png" width="158" alt="Visualizations pane under 'Build visual' with the Slicer icon (a small table with a funnel) outlined in red.">
   <span class="note side" style="top:26.8%"><p></p><p>Let's add some interactivity by allowing the user to select which years to visualize. We can do this with the "Slicer" visualization (in the "Visualizations" side panel).</p><p>Note: we want plain slicers, not "button" or "list" slicers.</p></span>
 </div>
 
