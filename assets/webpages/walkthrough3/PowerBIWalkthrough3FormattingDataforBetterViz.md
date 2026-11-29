@@ -287,7 +287,7 @@ It is possible in your data preview that it will show you multiple queries/sheet
 
 <img style="border:1px solid #000000" src="images/image10.png" width="624" alt="Power BI 'Choose data' page with three sheets listed under Excel workbook and a preview of the long-format table with Date, Country and corgis born columns, plus a 'Create' button.">
 
-Click on the "Create" button when you've found the right sheet.
+Click on the "Create" (or "Transform data" then "Create") button when you've found the right sheet.
 
 <div class="wt-row text-left">
   <div class="wt-col" style="--pt:28px">
