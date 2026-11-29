@@ -77,7 +77,7 @@ The link is available on the syllabus and on the Module 1 and Module 3 pages of 
 
 Further instructions on our [first walkthrough](COURSE_WEBPAGE/assets/webpages/walkthrough1/PowerBIWalkthrough1BasicBarChart.html).
 
-<img src="images/powerbi/walkthrough1link.png" style='border:1px solid #000000' alt="Image of the link on course webpage to the 'PowerBI Walkthrough #1'. Same link as text above.">
+<img src="images/powerbi/new_wt3_links.png" style='border:1px solid #000000' alt="Image of the link on course webpage to the 'PowerBI Walkthrough #1'. Same link as text above.">
 
 notes:
 further instructions are linked in our first walkthrough which we will start right after this lecture
