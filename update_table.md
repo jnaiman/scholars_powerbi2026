@@ -8,9 +8,9 @@ software. Text-only fixes are already made (see "Already done" at the bottom).
 
 | # | Where | Description | Suggested fix | Status |
 |---|---|---|---|---|
-| 1 | `_data/class.yml` → `course.time`, `course.location` | Workshop date/time and room are set to `TBD` (2025 was "Dec 3, 3:30-5pm", "Room TBD"). They appear on the syllabus. | Fill in this year's date/time and room. |  |
-| 2 | `_data/class.yml` → `urls` → `mediaspace` | The MediaSpace channel is still the "...Workshop 2025" channel. It's used in the Module 5 slides (`COURSE_MEDIASPACE`) and is now listed on the syllabus. | Keep it, or make a 2026 channel and paste the new URL here. Nothing else needs to change. |  |
-| 3 | `date:` front matter in every `module*/lecture*.md` | Lecture dates are still 2025 (Aug-Oct 2025). They aren't shown anywhere. | Optional: set them to the workshop date, or leave as is. |  |
+| 1 | `_data/class.yml` → `course.time`, `course.location` | Removed, along with `credit_hours`, `office`, `office_hours` and the IS445 `urls` entry, so they no longer show on the syllabus. `semester` is now `session`. | Nothing. | DONE |
+| 2 | `_data/class.yml` → `urls` → `mediaspace` | The MediaSpace channel is still the "...Workshop 2025" channel. It's used in the Module 5 slides (`COURSE_MEDIASPACE`) and is now listed on the syllabus. | Keep it, or make a 2026 channel and paste the new URL here. Nothing else needs to change. | DONE |
+| 3 | `date:` front matter in every `module*/lecture*.md` | Lecture dates are still 2025 (Aug-Oct 2025). They aren't shown anywhere. | Optional: set them to the workshop date, or leave as is. | DONE |
 
 ## Walkthroughs: re-run in the current software
 

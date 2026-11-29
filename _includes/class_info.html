@@ -2,16 +2,10 @@
 <table>
 <tr><td>
   <ul>
-    <li>{{co.semester}}</li>
-    <li>{{co.location}}, {{co.time}}</li>
-    <li>
-      <p>{{co.credit_hours}} Credit Hours</p>
-    </li>
+    <li>{{co.session}}</li>
     <li>Instructor: {{ii.name}}</li>
     <ul>
       <li>Email: {{ii.email}}</li>
-      <li>Office: {{ii.office}}</li>
-      <li>Office Hour: {{ii.office_hours}}</li>
       <li> Preferred Contact Method: email</li>
       </ul>
   </td>
@@ -21,8 +15,6 @@
   <li>Instructional Assistant: {{ta.name}}</li>
   <ul>
     <li>Email: {{ta.email}}</li>
-    <li>Office: {{ta.office}}</li>
-    <li>Office Hours: {{ta.office_hours}}</li>
   </ul>
   {% endfor %}
   {% for url in site.data.class.urls %}

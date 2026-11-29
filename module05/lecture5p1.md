@@ -135,4 +135,4 @@ The trick for tutorials/videos is to search for "PowerBI service" or "online-onl
 <br><br>
 
 #### Other, programming-heavy options
-* Check out some of the [online materials for IS445](COURSE_IS445)
+* Check out some of the [online materials for IS445](https://uiuc-ischool-dataviz.github.io/is445_bcu_fall2026/)
