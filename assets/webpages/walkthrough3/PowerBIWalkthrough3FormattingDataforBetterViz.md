@@ -77,9 +77,9 @@ This way, you can at least zoom into specific elements on the toolbar.
 
 </details>
 
-## Review from last time: Beginning Interactivity (original dataset)
+## Review from Walkthrough: Beginning Interactivity (original dataset)
 
-Last time we added some interactivity, but not all of it worked in the way that we wanted:
+Last Walkthrough we added some interactivity, but not all of it worked in the way that we wanted:
 
 <img style="border:1px solid #000000" src="images/image54.png" width="624" alt="Dashboard from last time: a 'Number of Corgis Born over Time' bar chart comparing United States and United Kingdom, a map of France titled 'Russia and Spain', a 'Years' slider set from 1963 to 2009, and a slicer titled 'Switzerland, Spain, Serbia' that lists numbers (0, 1, 2, 3...) instead of country names.">
 
@@ -158,7 +158,7 @@ This should give us the following view of our data (which is also what we would 
 
 Now we will go step by step through the following transformations:
 
-1. Create a date-type column from the Years column
+<!--1. Create a date-type column from the Years column-->
 
 #### Step 3.1: Format the Years Column
 
