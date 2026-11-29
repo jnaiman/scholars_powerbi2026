@@ -91,7 +91,7 @@ changed.
 | 24 | Lecture 5.1 | Power BI Desktop download link (`download/details.aspx?id=58494`) returned 403 to the checker. Microsoft also distributes Desktop through the Microsoft Store. | Open in a browser. If it redirects or is retired, use the Power BI Desktop product page (https://www.microsoft.com/en-us/microsoft-fabric/features/power-bi/desktop, checked working). | DONE |
 | 25 | Syllabus, Module 3 | "Microsoft's Getting Started with PowerBI" (`microsoft.com/en-us/power-platform/products/power-bi/getting-started-with-power-bi`) returned 403. | Open in a browser and replace if it's dead. | DONE |
 | 26 | Lecture 3.1 | Screenshots of Power BI online (`powerbi_first_view.png`, `selectlanguage1/2.png`, `find_powerbi_app.png`, `pin_powerbi_app.png`) and the Outlook "Apps" panel. | Compare with the current UI and retake if needed. | DONE |
-| 27 | Lecture 4.1 | `changingLanguageExcel.png` (Excel for Mac language setting). | Compare with current Excel and retake if needed. |  |
+| 27 | Lecture 4.1 | `changingLanguageExcel.png` (Excel for Mac language setting). | Compare with current Excel and retake if needed. | DONE |
 | 28 | Lecture 5.1 | New wording for the Power BI Desktop and Tableau pros/cons (see "Already done"). | Read once to confirm you're happy with it. |  |
 
 ## Part 2: needs checking or a decision

@@ -89,7 +89,7 @@ The trick for tutorials/videos is to search for "PowerBI service" or "online-onl
 * [Vega/Vega-lite](https://vega.github.io/)
   * pros: free, easily links to data on the web
   * cons: requires more programming/JSON knowledge, trickier to embed in some webpages
-  * see example of usage in [this online CV/resume for IS445](https://github.com/jnaiman/online_cv_public)
+  * see example of usages in [the WebViz Scholars website](https://jnaiman.github.io/scholars_webviz2026/)
 
 ---
 
@@ -136,3 +136,4 @@ The trick for tutorials/videos is to search for "PowerBI service" or "online-onl
 
 #### Other, programming-heavy options
 * Check out some of the [online materials for IS445](https://uiuc-ischool-dataviz.github.io/is445_bcu_fall2026/)
+* And [the WebViz Scholars website](https://jnaiman.github.io/scholars_webviz2026/) for this year
