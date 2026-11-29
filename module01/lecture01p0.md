@@ -61,7 +61,7 @@ Power query is something we won't be using right away, but we will be using it s
 
 Further instructions on our [third walkthrough](COURSE_WEBPAGE/assets/webpages/walkthrough3/PowerBIWalkthrough3FormattingDataforBetterViz.html).
 
-<img src="images/excel/thirdwalkthroughscholars.png" alt="Highlight of link to the 'Third Walkthrough' of PowerBI on our Syllabus.">
+<img src="images/excel/new_wt3.png" alt="Highlight of link to the 'Third Walkthrough' of PowerBI on our Syllabus.">
 
 notes:
 This will be something we'll use with our third walkthrough, but in case you haven't yet, to install...
