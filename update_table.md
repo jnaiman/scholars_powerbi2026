@@ -31,11 +31,13 @@ then re-export the HTML ("Download → Web page") so the two stay in sync.
 Re-exporting overwrites the HTML-only fixes listed in #31, so make those in the
 Google Doc first.
 
-**Walkthroughs 1 and 2 are now Markdown:** edit
-`assets/webpages/walkthrough1/PowerBIWalkthrough1BasicBarChart.md` and
-`assets/webpages/walkthrough2/PowerBIWalkthrough2BeginningInteractivity_ori.md`
+**All three walkthroughs are now Markdown:** edit
+`assets/webpages/walkthrough1/PowerBIWalkthrough1BasicBarChart.md`,
+`assets/webpages/walkthrough2/PowerBIWalkthrough2BeginningInteractivity_ori.md` and
+`assets/webpages/walkthrough3/PowerBIWalkthrough3FormattingDataforBetterViz.md`
 directly (same published URLs). The old Google Docs exports are kept, unpublished,
-with a `_` in front of the filename. Don't re-export WT1 or WT2 from the Google Docs. Then check that the MediaSpace videos linked from Modules 3
+with a `_` in front of the filename. Don't re-export the walkthroughs from the Google
+Docs; the Markdown files are now the source. Then check that the MediaSpace videos linked from Modules 3
 and 4 still match.
 
 **Type** says where each row came from:
