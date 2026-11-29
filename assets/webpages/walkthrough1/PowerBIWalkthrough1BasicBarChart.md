@@ -25,7 +25,8 @@ title: "PowerBI Walkthrough #1 -- Basic Bar Chart"
 
 This walkthrough will walk us through making a simple barchart with the corgis dataset. We'll move onto some more complex charts after that.
 
-### Notes for instructors
+<details markdown="1">
+<summary><strong>Notes for instructors</strong> (click to expand)</summary>
 
 Example file is the "Dashboard1, SP25" file in the "IS457 Prep Materials (SP25)" Workspace in outlook.
 
@@ -42,6 +43,8 @@ Things that can go wrong:
    You can also have them try downloading the CSV file and then uploading it themselves.
 
 2. Students may have issues on the "loading" screen once they make the connection with the data. For this, you can have them wait a while, or if it takes a very long time to load, you can have them refresh the loading screen and do the process again.
+
+</details>
 
 ## Opening up PowerBI (online, free version)
 
