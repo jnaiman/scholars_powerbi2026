@@ -158,6 +158,23 @@ layout: default
         </div>
         {% endfor %}
 
+        {% for file in f.files %}
+        <div class="column has-text-centered">
+            <div>
+                <p>
+                    <span class="icon is-large"><i class="fas fa-2x fa-file-download"></i></span>
+                </p>
+                <p>
+		  {% if file.type == "fileLink" %}
+                   <a href="{{ file.link }}">{{ file.title }}</a>
+		  {% else %}
+                   <a href="{{ "/" | append: file.link | relative_url }}">{{ file.title }}</a>
+		  {% endif %}
+                </p>
+            </div>
+        </div>
+        {% endfor %}
+
         {% for example in f.otherslides %}
         <div class="column has-text-centered">
             <div>

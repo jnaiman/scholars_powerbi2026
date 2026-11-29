@@ -28,7 +28,7 @@ data:
 files:
   - filename: MyFirstDashboard.pbix
     type: file
-    title: Corgis per country over time, already loaded in PowerBI (.pbix)
+    title: PowerBI file with data (.pbix)
     description: A PowerBI file with the corgi data already loaded. Download it, then in PowerBI online go to "My workspace" → "Import" and upload it from your computer.
     link: assets/webpages/walkthrough1/files/MyFirstDashboard.pbix
 ---
